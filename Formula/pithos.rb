@@ -1,9 +1,9 @@
 class Pithos < Formula
   desc "Pithos launcher"
   homepage "https://github.com/anton-kochev/pithos"
-  version "0.42.0"
-  url "https://github.com/anton-kochev/pithos/releases/download/v0.42.0/pithos-aarch64-apple-darwin.tar.gz"
-  sha256 "6765925302eac067feaaeeab0e3f3205fcc9fb1ae1786fe7f14703c9bffed53f"
+  version "0.43.0"
+  url "https://github.com/anton-kochev/pithos/releases/download/v0.43.0/pithos-aarch64-apple-darwin.tar.gz"
+  sha256 "ab4ed60de153a96c613af232d905475c5e99bd1a0d400e6752b704584e5d64ec"
 
   depends_on arch: :arm64
   depends_on :macos
